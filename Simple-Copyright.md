@@ -1,5 +1,6 @@
 #####jsonHTML Copyright License v1.3 2016 Jesse Parnell
 
+Note: The Author of jsonHTML is studying the GNU Free Software License, and will make a decision on an official license shortly. This is a license that you can use for now, it's nearly identical to the GNU license.
 
 #####Summary:
 The reason why I wrote this license, is so that anyone using my code can understand what they are making an agreement to, and what their rights are without having to go to a lawyer. All I ask is for you to utilize your brain, read this license as it is in context of the entire document, and do not try to stretch it's boundaries, as doing so may cause this license to be destroyed, and a newer one implemented with non-free restrictions... which would be sad, and terrible to the whole programming community. You must understand that my hand is forced into implementing any sort of license, people never want to be held accountable for their actions, politicians and governments have their agendas. People enjoy stealing your rights, this is an attempt to protect those rights. This license attempts to protect you and I, and anyone who helped to develop it. I would rather just throw my code out onto the web and let everyone do as they please with it, but that's not practical in the world that we live in today.
